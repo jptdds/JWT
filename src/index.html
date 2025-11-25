@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Exemplo JWT sem banco</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Exemplo JWT sem banco</h1>
+    <section id="login-section">
+      <h2>Criar login</h2>
+       <h2>Login</h2>
+      <form id="new-login">
+        <label>Usuário <input type="text" name="new-username" required /></label>
+        <label>Senha <input type="password" name="new-password" required /></label>
+        <button type="submit">Entrar</button>
+      </form>
+      <div id="login-msg" class="msg"></div>
+    </section>
+    <section id="protected-section">
+      <section id="login-section">
+        <form id="login-form">
+        <label>Usuário <input type="text" name="username" required /></label>
+        <label>Senha <input type="password" name="password" required /></label>
+        <button type="submit">Entrar</button>
+      </form>
+      <div id="login-msg" class="msg"></div>
+    </section>
+
+      <h2>Área Protegida</h2>
+      <button id="check-btn">Ver Perfil Protegido</button>
+      <pre id="profile"></pre>
+      <button id="logout-btn">Sair</button>
+    </section>
+  </div>
+  <script src="./script.js"></script>
+</body>
+</html>
